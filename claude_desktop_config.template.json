@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "slack-server": {
+      "command": "node",
+      "args": ["C:/Users/tsama/Slack_Mcp_Server_official_code/server/Slack-Mcp-Server.js"],
+      "cwd": "C:/Users/tsama/Slack_Mcp_Server_official_code",
+      "env": {
+        "mcp_test_BOT_TOKEN": "YOUR_MCP_TEST_BOT_TOKEN_HERE",
+        "mcp_test_BOT_TEAM_ID": "YOUR_MCP_TEST_BOT_TEAM_ID_HERE",
+        "ShiftAiBot_BOT_TOKEN": "YOUR_SHIFTAI_BOT_TOKEN_HERE",
+        "ShiftAiBot_BOT_TEAM_ID": "YOUR_SHIFTAI_BOT_TEAM_ID_HERE"
+      }
+    }
+  }
+}
